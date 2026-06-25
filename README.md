@@ -1,7 +1,5 @@
 # Sistema de Votación — DApp (Blockchain)
 
-**Práctica final · Blockchain · Curso 2526 — Javier Ibarra**
-
 Aplicación descentralizada (DApp) que permite gestionar una votación sobre la red Ethereum. El frontend se comunica con un Smart Contract escrito en Solidity y desplegado en la red de pruebas **Sepolia**, usando **MetaMask** como wallet y **Ethers.js v6** como puente entre la web y la blockchain.
 
 - **Dirección del contrato (Sepolia):** `0x23a1BC68A746f7C017A552c3c48371cBB3cb8e5E`
