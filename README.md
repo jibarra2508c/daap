@@ -13,7 +13,7 @@ Aplicación descentralizada (DApp) que permite gestionar una votación sobre la 
 
 ## Proceso de desarrollo
 
-El proyecto parte de tres ficheros proporcionados (`index.html`, `style.css` y el contrato `03_SistemaVotacio.sol`). El trabajo de desarrollo se centró en el fichero **`app.js`**, que da toda la lógica Web3 a la interfaz:
+El proyecto parte de tres ficheros proporcionados (`index.html`, `style.css` y el contrato `03_SistemaVotacio.sol`, incluido en este repo en [`contracts/`](contracts/03_SistemaVotacio.sol)). El trabajo de desarrollo se centró en el fichero **`app.js`**, que da toda la lógica Web3 a la interfaz:
 
 1. **Despliegue del contrato** en Remix sobre Sepolia, obteniendo la **dirección** y el **ABI**.
 2. **Conexión Web3** con MetaMask (`connectWallet`) y carga del contrato con su ABI y dirección (`loadContractData`).
